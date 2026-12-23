@@ -1,0 +1,42 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211607\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A20F1279-4BB6-35E0-4E8D-4F9424734794}|Lab\u211607\\Lab\u211607.csproj|d:\\\u043B\u0430\u0431\u044B \u043A\u043F\u0438\u044F\u043F\\lab\u211607\\lab\u211607\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A20F1279-4BB6-35E0-4E8D-4F9424734794}|Lab\u211607\\Lab\u211607.csproj|solutionrelative:lab\u211607\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211607\\Lab\u211607\\Program.cs",
+              "RelativeDocumentMoniker": "Lab\u211607\\Program.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211607\\Lab\u211607\\Program.cs",
+              "RelativeToolTip": "Lab\u211607\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-23T06:57:47.473Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
